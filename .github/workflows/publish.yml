@@ -42,6 +42,7 @@ jobs:
           if digest!=expected: raise SystemExit('Empreinte APK non conforme')
           Path('/tmp/jumas-empire.apk').write_bytes(apk)
           Path('/tmp/version.txt').write_text(version)
+          Path('/tmp/versioncode.txt').write_text(str(int(data['versionCode'])))
           manifest={
               'versionCode':int(data['versionCode']),
               'versionName':version,
@@ -60,7 +61,8 @@ jobs:
           "$TOOL" verify --print-certs /tmp/jumas-empire.apk
           PACKAGE=$("$AAPT" dump badging /tmp/jumas-empire.apk 2>/dev/null | head -1 || true)
           echo "$PACKAGE" | grep -q "name='fr.jumas.empire'"
-          echo "$PACKAGE" | grep -q "versionCode='8'"
+          CODE=$(cat /tmp/versioncode.txt)
+          echo "$PACKAGE" | grep -q "versionCode='$CODE'"
       - name: Publier la release et le manifeste
         env:
           GH_TOKEN: ${{ github.token }}
