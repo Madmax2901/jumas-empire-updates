@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.12.0",
-  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.12.0/jumas-empire.apk",
-  "sha256": "7fe824678f4700c06fbb55bba8171ca01ac866e35e0490eac67340920adfbdc6",
-  "notes": "Marché : prix d’achat moyen pondéré, flèches ↗ rentable / = neutre / ↘ à perte, meilleure vente et alertes produit par produit. Fiches détaillées des équipements et de leurs bonus."
+  "versionCode": 15,
+  "versionName": "0.13.0",
+  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.13.0/jumas-empire.apk",
+  "sha256": "bbeae6414b141e887bf7b79c6b25fce12377516df74802ca421ab14c3b0d2491",
+  "notes": "Marché : quantité −/+ indépendante pour chaque marchandise, total d'achat et de vente actualisé par produit, prix unitaire et bénéfice estimé pour la quantité choisie. Plus de sélecteur commun en haut."
 }
