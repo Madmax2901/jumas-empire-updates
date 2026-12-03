@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8.0",
-  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.8.0/jumas-empire.apk",
-  "sha256": "851123e404198d52891a41afe56531c4936db2d84f50558e526f99def537a195",
-  "notes": "Mises à jour directement dans le jeu, vérification à l’ouverture, téléchargement et installation sécurisée."
+  "versionCode": 9,
+  "versionName": "0.9.0",
+  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.9.0/jumas-empire.apk",
+  "sha256": "ec38ac5ebea33638a0f483da0f7041111c6899a525211b88ef0212825daa72f4",
+  "notes": "Marché noir : 90 objets fictifs, drogues, armes, bijoux, contrebande, pression policière, nouvelle ambiance criminelle. Sauvegardes conservées."
 }
