@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0.11.1",
-  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.11.1/jumas-empire.apk",
-  "sha256": "bdba49b6bea92bb4d44bca4672891be979e259aa0317cbae6a27be7930747b42",
-  "notes": "Correctif portraits : trois grandes cartes par ligne, fin du chevauchement des surnoms et disparition du titre dupliqué. Les six visages, expressions, selfies et sauvegardes sont conservés."
+  "versionCode": 13,
+  "versionName": "0.11.2",
+  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.11.2/jumas-empire.apk",
+  "sha256": "5c2ae89a0e2fce4a619b86c068f3d27deec0a32deda0f811def00e0b97880097",
+  "notes": "Correctif portraits : fin du débordement de l'avatar sur l'accueil, grille de six personnages bien alignée et suppression du titre répété. Sauvegardes et portraits conservés."
 }
