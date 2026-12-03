@@ -1,0 +1,86 @@
+name: Publier un APK Jumas Empire vérifié
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'requests/*.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Télécharger et vérifier l'APK signé
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib,json,os,re,urllib.parse,urllib.request,zipfile
+          from pathlib import Path
+          requests=[json.loads(p.read_text(encoding='utf-8')) for p in Path('requests').glob('*.json')]
+          if not requests: raise SystemExit('Aucune requête')
+          data=max(requests,key=lambda x:int(x['versionCode']))
+          version=str(data['versionName'])
+          if not re.fullmatch(r'\d+\.\d+\.\d+',version): raise SystemExit('Version invalide')
+          url=data['artifact_url']
+          parsed=urllib.parse.urlparse(url)
+          if parsed.scheme!='https' or not parsed.hostname.endswith('.oaiusercontent.com') or not parsed.path.startswith('/files/'):
+              raise SystemExit('Hébergeur d’archive non autorisé')
+          expected=data['sha256']
+          if not re.fullmatch(r'[0-9a-f]{64}',expected): raise SystemExit('SHA invalide')
+          with urllib.request.urlopen(url,timeout=60) as r:
+              raw=r.read(30*1024*1024+1)
+          if len(raw)>30*1024*1024: raise SystemExit('Archive trop volumineuse')
+          import io
+          with zipfile.ZipFile(io.BytesIO(raw)) as z:
+              members=[n for n in z.namelist() if n.endswith('.apk')]
+              if len(members)!=1: raise SystemExit('Archive non conforme')
+              apk=z.read(members[0])
+          digest=hashlib.sha256(apk).hexdigest()
+          if digest!=expected: raise SystemExit('Empreinte APK non conforme')
+          Path('/tmp/jumas-empire.apk').write_bytes(apk)
+          Path('/tmp/version.txt').write_text(version)
+          manifest={
+              'versionCode':int(data['versionCode']),
+              'versionName':version,
+              'apkUrl':'https://github.com/Madmax2901/jumas-empire-updates/releases/download/v'+version+'/Jumas-Empire-FR-'+version+'.apk',
+              'sha256':digest,
+              'notes':str(data.get('notes','Nouvelle version disponible'))[:500]
+          }
+          Path('/tmp/latest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          print('Version vérifiée '+version+' SHA-256 '+digest)
+          PY
+      - name: Vérifier signature et identité de paquet
+        run: |
+          set -euo pipefail
+          TOOL=$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -1)
+          AAPT=$(find "$ANDROID_HOME/build-tools" -type f -name aapt | sort -V | tail -1)
+          "$TOOL" verify --print-certs /tmp/jumas-empire.apk
+          "$AAPT" dump badging /tmp/jumas-empire.apk | head -1 | grep "name='fr.jumas.empire'"
+      - name: Publier la release et le manifeste
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          VERSION=$(cat /tmp/version.txt)
+          TAG="v${VERSION}"
+          TARGET=Madmax2901/jumas-empire-updates
+          if gh release view "$TAG" --repo "$TARGET" >/dev/null 2>&1; then
+            echo "Version $VERSION déjà publiée"
+            exit 0
+          fi
+          gh release create "$TAG" "/tmp/jumas-empire.apk#Jumas-Empire-FR-${VERSION}.apk" \
+            --repo "$TARGET" --title "Jumas Empire FR ${VERSION}" \
+            --notes "Mise à jour vérifiée de Jumas Empire FR" --latest
+          BASE64=$(base64 -w0 /tmp/latest.json)
+          PRIOR=$(gh api "repos/$TARGET/contents/latest.json" --jq .sha 2>/dev/null || true)
+          if [ -n "$PRIOR" ]; then
+            gh api -X PUT "repos/$TARGET/contents/latest.json" \
+              -f message="Publier mise à jour $VERSION" -f sha="$PRIOR" -f content="$BASE64" >/dev/null
+          else
+            gh api -X PUT "repos/$TARGET/contents/latest.json" \
+              -f message="Publier mise à jour $VERSION" -f content="$BASE64" >/dev/null
+          fi
+          echo "Mise à jour Jumas Empire $VERSION prête"
