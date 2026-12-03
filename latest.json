@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11.0",
-  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.11.0/jumas-empire.apk",
-  "sha256": "039c504f86fe55983027cca63f5e783d49c9d1825a8197dabdabaf6a513d7579",
-  "notes": "6 personnages photoréalistes, 36 expressions dynamiques, avatar modifiable dans la carrière, émotions selon ventes, police et événements. Selfie conservé."
+  "versionCode": 12,
+  "versionName": "0.11.1",
+  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.11.1/jumas-empire.apk",
+  "sha256": "bdba49b6bea92bb4d44bca4672891be979e259aa0317cbae6a27be7930747b42",
+  "notes": "Correctif portraits : trois grandes cartes par ligne, fin du chevauchement des surnoms et disparition du titre dupliqué. Les six visages, expressions, selfies et sauvegardes sont conservés."
 }
