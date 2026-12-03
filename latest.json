@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.13.0",
-  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.13.0/jumas-empire.apk",
-  "sha256": "bbeae6414b141e887bf7b79c6b25fce12377516df74802ca421ab14c3b0d2491",
-  "notes": "Marché : quantité −/+ indépendante pour chaque marchandise, total d'achat et de vente actualisé par produit, prix unitaire et bénéfice estimé pour la quantité choisie. Plus de sélecteur commun en haut."
+  "versionCode": 16,
+  "versionName": "0.14.0",
+  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.14.0/jumas-empire.apk",
+  "sha256": "6b346856dadd3996ff9059e230b69c4ad2ef2a60e9f1b2c30bffbb1419707844",
+  "notes": "Économie équilibrée : 30 $ de charges journalières en début de carrière, salaires et frais des planques, plus de gros bonus en passant les jours sans agir. Bilan du dernier jour dans Gestion. Alertes Entrepôt plein avec nombre de places manquantes."
 }
