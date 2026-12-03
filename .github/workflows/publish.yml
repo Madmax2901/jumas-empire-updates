@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'requests/*.json'
+      - '.github/workflows/publish.yml'
   workflow_dispatch:
 permissions:
   contents: write
@@ -58,7 +59,9 @@ jobs:
           TOOL=$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -1)
           AAPT=$(find "$ANDROID_HOME/build-tools" -type f -name aapt | sort -V | tail -1)
           "$TOOL" verify --print-certs /tmp/jumas-empire.apk
-          "$AAPT" dump badging /tmp/jumas-empire.apk | head -1 | grep "name='fr.jumas.empire'"
+          PACKAGE=$("$AAPT" dump badging /tmp/jumas-empire.apk 2>/dev/null | head -1 || true)
+          echo "$PACKAGE" | grep -q "name='fr.jumas.empire'"
+          echo "$PACKAGE" | grep -q "versionCode='8'"
       - name: Publier la release et le manifeste
         env:
           GH_TOKEN: ${{ github.token }}
