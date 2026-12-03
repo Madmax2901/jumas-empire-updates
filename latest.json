@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10.0",
-  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.10.0/jumas-empire.apk",
-  "sha256": "bb183e4f4a8fd8ea3f2d7b7aafeafa5d4c810188d99685f13943e8c2d7531ec4",
-  "notes": "Mode Carrière : démarrez comme petit dealer avec 800 $, surnom personnalisé, selfie ou photo de galerie facultatifs, progression en six rangs, et anciennes sauvegardes conservées."
+  "versionCode": 11,
+  "versionName": "0.11.0",
+  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.11.0/jumas-empire.apk",
+  "sha256": "039c504f86fe55983027cca63f5e783d49c9d1825a8197dabdabaf6a513d7579",
+  "notes": "6 personnages photoréalistes, 36 expressions dynamiques, avatar modifiable dans la carrière, émotions selon ventes, police et événements. Selfie conservé."
 }
