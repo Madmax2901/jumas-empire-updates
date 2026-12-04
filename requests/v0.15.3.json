@@ -1,0 +1,7 @@
+{
+  "versionCode": 20,
+  "versionName": "0.15.3",
+  "sha256": "9f2d94a11275428db8afdb17b7f274afbdd78b8313f9524992e5f513f9653b28",
+  "notes": "Après chaque achat ou vente réussi, la quantité sélectionnée du produit revient automatiquement à 1. Les autres sélecteurs ne changent pas ; les opérations refusées conservent leur quantité. Compatible avec « Vendre tout » et les sauvegardes existantes.",
+  "artifact_url": "https://sdmntprnortheu.oaiusercontent.com/files/00000000-2d28-81f4-8529-82495f2b6bc7/raw?se=2026-12-04T08%3A02%3A25Z&sp=r&sv=2026-06-06&sr=b&scid=318fa1f3-1eaf-5466-8f94-8358082f4746&skoid=697a5987-0cd9-4222-b5b8-500b90fa271b&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-04T06%3A10%3A57Z&ske=2026-12-05T06%3A10%3A57Z&sks=b&skv=2026-06-06&sig=3KwotU8eu%2BItVJXUFEEOwEmFHMTUdHR9BsfPna/Fi6g%3D"
+}
