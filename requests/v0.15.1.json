@@ -1,0 +1,7 @@
+{
+  "versionCode": 18,
+  "versionName": "0.15.1",
+  "sha256": "43a72aea4180b3279f7a40a1ab210c65c673bd9f972b7d94fc1ca357ecdc587a",
+  "notes": "Vendre n'affiche maintenant que les articles réellement possédés (sur l'accueil et dans le marché complet). Un message clair apparaît lorsque le stock est vide. L'onglet Acheter et les sauvegardes ne changent pas.",
+  "artifact_url": "https://sdmntprnortheu.oaiusercontent.com/files/00000000-7bdc-81f4-bfb8-a6228cced0a5/raw?se=2026-12-04T04%3A16%3A44Z&sp=r&sv=2026-06-06&sr=b&scid=7dee6306-4c7b-5ad4-a894-ef2f47083399&skoid=697a5987-0cd9-4222-b5b8-500b90fa271b&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-04T00%3A16%3A56Z&ske=2026-12-05T00%3A16%3A56Z&sks=b&skv=2026-06-06&sig=OjsTwsAqe8M/urLCDfaWceSnHE%2BMvByYeqHo%2BDD8fgM%3D"
+}
