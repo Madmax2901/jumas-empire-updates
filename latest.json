@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.15.4",
-  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.15.4/jumas-empire.apk",
-  "sha256": "97c2726906bfd930d2c9350cdd9738d620275ad705f6a2fe5dced723ec1fe7d7",
-  "notes": "Une offre livrée ne peut plus être payée plusieurs fois le même jour. Les achats ne rapportent plus à la revente au même cours le même jour, même en changeant de quartier. Les cours futurs peuvent encore rendre une vente rentable. Sauvegardes et missions en cours conservées."
+  "versionCode": 22,
+  "versionName": "0.15.5",
+  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.15.5/jumas-empire.apk",
+  "sha256": "a53b7f8c5720d17041a9942aaaab0c7edfcccf17e2f65cf325837fd8031e9d71",
+  "notes": "Les produits sont désormais classés du plus cher au moins cher selon leur prix unitaire actuel dans Acheter et Vendre, sur l'accueil et dans le marché complet. Les filtres, les stocks, les statistiques et les correctifs économiques restent intacts."
 }
