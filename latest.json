@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "0.14.0",
-  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.14.0/jumas-empire.apk",
-  "sha256": "6b346856dadd3996ff9059e230b69c4ad2ef2a60e9f1b2c30bffbb1419707844",
-  "notes": "Économie équilibrée : 30 $ de charges journalières en début de carrière, salaires et frais des planques, plus de gros bonus en passant les jours sans agir. Bilan du dernier jour dans Gestion. Alertes Entrepôt plein avec nombre de places manquantes."
+  "versionCode": 17,
+  "versionName": "0.15.0",
+  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.15.0/jumas-empire.apk",
+  "sha256": "1ef56e61e08e27ff02497226724a7e549f1eedcef12bfc82208385c69b058fd9",
+  "notes": "La rue et ses dangers : quatre quartiers avec prix, risques et rivaux, quatre contacts et missions, confiance et respect local, journal de carrière, conséquences des dettes et redressement. Sauvegardes conservées."
 }
