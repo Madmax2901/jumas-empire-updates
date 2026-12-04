@@ -1,0 +1,7 @@
+{
+  "versionCode": 19,
+  "versionName": "0.15.2",
+  "sha256": "5711a560ac79e6510175f7a7881d267d9d4f17bacb6b01572b57d2ad152c4cb2",
+  "notes": "Bouton Vendre tout par produit avec stock et montant total, même au-delà de 25 unités. Sur chaque achat : marge de revente immédiate, résultat pour la quantité choisie, comparaison avec la moyenne des prix réellement relevés dans la ville et le quartier. Sauvegardes conservées.",
+  "artifact_url": "https://sdmntprdenmarkeast.oaiusercontent.com/files/00000000-f500-8210-8628-cfa514c444d4/raw?se=2026-12-04T04%3A35%3A14Z&sp=r&sv=2026-06-06&sr=b&scid=2e2258fc-d4d4-5e77-8c6e-dbcd7c7a1314&skoid=697a5987-0cd9-4222-b5b8-500b90fa271b&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-04T01%3A15%3A40Z&ske=2026-12-05T01%3A15%3A40Z&sks=b&skv=2026-06-06&sig=gR5QsRJ5oEJYtMxWC42NKGdgq7U%2BBvfO8eKCs8PjVYM%3D"
+}
