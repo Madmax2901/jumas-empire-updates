@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.15.0",
-  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.15.0/jumas-empire.apk",
-  "sha256": "1ef56e61e08e27ff02497226724a7e549f1eedcef12bfc82208385c69b058fd9",
-  "notes": "La rue et ses dangers : quatre quartiers avec prix, risques et rivaux, quatre contacts et missions, confiance et respect local, journal de carrière, conséquences des dettes et redressement. Sauvegardes conservées."
+  "versionCode": 18,
+  "versionName": "0.15.1",
+  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.15.1/jumas-empire.apk",
+  "sha256": "43a72aea4180b3279f7a40a1ab210c65c673bd9f972b7d94fc1ca357ecdc587a",
+  "notes": "Vendre n'affiche maintenant que les articles réellement possédés (sur l'accueil et dans le marché complet). Un message clair apparaît lorsque le stock est vide. L'onglet Acheter et les sauvegardes ne changent pas."
 }
