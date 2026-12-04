@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.15.2",
-  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.15.2/jumas-empire.apk",
-  "sha256": "5711a560ac79e6510175f7a7881d267d9d4f17bacb6b01572b57d2ad152c4cb2",
-  "notes": "Bouton Vendre tout par produit avec stock et montant total, même au-delà de 25 unités. Sur chaque achat : marge de revente immédiate, résultat pour la quantité choisie, comparaison avec la moyenne des prix réellement relevés dans la ville et le quartier. Sauvegardes conservées."
+  "versionCode": 20,
+  "versionName": "0.15.3",
+  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.15.3/jumas-empire.apk",
+  "sha256": "9f2d94a11275428db8afdb17b7f274afbdd78b8313f9524992e5f513f9653b28",
+  "notes": "Après chaque achat ou vente réussi, la quantité sélectionnée du produit revient automatiquement à 1. Les autres sélecteurs ne changent pas ; les opérations refusées conservent leur quantité. Compatible avec « Vendre tout » et les sauvegardes existantes."
 }
