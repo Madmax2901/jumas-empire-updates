@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.15.5",
-  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.15.5/jumas-empire.apk",
-  "sha256": "a53b7f8c5720d17041a9942aaaab0c7edfcccf17e2f65cf325837fd8031e9d71",
-  "notes": "Les produits sont désormais classés du plus cher au moins cher selon leur prix unitaire actuel dans Acheter et Vendre, sur l'accueil et dans le marché complet. Les filtres, les stocks, les statistiques et les correctifs économiques restent intacts."
+  "versionCode": 23,
+  "versionName": "0.15.6",
+  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.15.6/jumas-empire.apk",
+  "sha256": "b98ff0d833205b7f08b73f9367b344574cb52b48d3107f2e4c9d304046680b4c",
+  "notes": "Marché : sélecteur compact (prix décroissant/croissant, nom A-Z/Z-A, meilleures affaires), filtres rang débloqué et achat possible. Profil : suppression du marché en double. Sauvegardes et corrections économiques conservées."
 }
