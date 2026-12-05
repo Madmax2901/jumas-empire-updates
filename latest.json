@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.15.6",
-  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.15.6/jumas-empire.apk",
-  "sha256": "b98ff0d833205b7f08b73f9367b344574cb52b48d3107f2e4c9d304046680b4c",
-  "notes": "Marché : sélecteur compact (prix décroissant/croissant, nom A-Z/Z-A, meilleures affaires), filtres rang débloqué et achat possible. Profil : suppression du marché en double. Sauvegardes et corrections économiques conservées."
+  "versionCode": 24,
+  "versionName": "0.16.0",
+  "apkUrl": "https://github.com/Madmax2901/jumas-empire-updates/releases/download/v0.16.0/jumas-empire.apk",
+  "sha256": "fd0bf6d5dcb6ee8e68738c9d72bc0682016e9cea5277822e691927c543bd4349",
+  "notes": "Économie progressive : débutants sans frais et sans baisse de prix pour les 12 premières unités de chaque marchandise par jour ; demande limitée progressivement sur les grosses ventes, prix exacts pour Vendre/Vendre tout, frais de réseau légers uniquement aux rangs élevés (1 %, 2 %, 3,5 %). Tests économiques et sauvegardes conservés."
 }
