@@ -1,0 +1,7 @@
+{
+  "versionCode": 23,
+  "versionName": "0.15.6",
+  "sha256": "b98ff0d833205b7f08b73f9367b344574cb52b48d3107f2e4c9d304046680b4c",
+  "notes": "Marché : sélecteur compact (prix décroissant/croissant, nom A-Z/Z-A, meilleures affaires), filtres rang débloqué et achat possible. Profil : suppression du marché en double. Sauvegardes et corrections économiques conservées.",
+  "artifact_url": "https://sdmntprdenmarkeast.oaiusercontent.com/files/00000000-cdc8-8210-84c3-80b2f284dd3e/raw?se=2026-12-05T04%3A58%3A28Z&sp=r&sv=2026-06-06&sr=b&scid=0f5e3eb5-262e-554e-bac0-90181b05407c&skoid=697a5987-0cd9-4222-b5b8-500b90fa271b&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-05T00%3A20%3A58Z&ske=2026-12-06T00%3A20%3A58Z&sks=b&skv=2026-06-06&sig=4NSmoOQ8ADxnmH2SioibpBlytB6UoxOhjbb/Y59i8vQ%3D"
+}
